@@ -24,7 +24,7 @@ function Scanner() {
       const token = localStorage.getItem("token");
 
       const res = await axios.post(
-        "http://localhost:5000/api/scan",
+        "https://vulnscan-82wq.onrender.com/api/scan",
         { url },
         {
           headers: {
