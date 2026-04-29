@@ -17,7 +17,7 @@ function Signup() {
 
   const handleSignup = async () => {
     try {
-      await axios.post("http://localhost:5000/api/auth/signup", form);
+     await axios.post("https://vulnscan-82wq.onrender.com/api/auth/signup", form);
       navigate("/login");
     } catch (error) {
       console.log(error);
