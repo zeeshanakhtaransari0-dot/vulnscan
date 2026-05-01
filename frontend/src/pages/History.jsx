@@ -9,7 +9,7 @@ function History() {
       try {
         const token = localStorage.getItem("token");
 
-        const res = await axios.get("http://localhost:5000/api/history", {
+        const res = await axios.get("https://vulnscan-82wq.onrender.com/api/history", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
